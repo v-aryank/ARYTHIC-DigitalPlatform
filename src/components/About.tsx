@@ -61,25 +61,6 @@ const About = () => {
             </div>
           ))}
         </div>
-
-        {/* Story Section */}
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="glass-card p-8 md:p-12">
-            <h3 className="text-2xl font-bold font-display mb-6 gradient-text">
-              The Arythic Story
-            </h3>
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              Founded with a vision to bridge the gap between academic research and practical 
-              digital solutions, Arythic has grown into a comprehensive platform serving clients, 
-              startups, researchers, and professionals worldwide.
-            </p>
-            <p className="text-muted-foreground leading-relaxed">
-              Our unique approach combines the precision of research methodology with the agility 
-              of modern development practices. We don't just build solutions — we create 
-              experiences that are backed by data, refined through iteration, and designed for impact.
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );

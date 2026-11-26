@@ -16,19 +16,33 @@ const portfolioSegments = [
     icon: <Globe className="w-8 h-8 text-primary" />,
     projects: [
       {
-        name: "VIRO-Proto",
-        description: "A personal AI Observation & Experimentation tool. A research-oriented web prototype focused on intelligent system behavior, interaction models, and experimental digital interfaces.",
-        link: "https://viro-proto.vercel.app/", // Placeholder link
+        name: "Resource Library MEC",
+        description: "Academic resources, assignment tools, printing services, and student communities — brought together for MEC students.",
+        link: "https://resourcelibrary-mec.vercel.app/", // Placeholder link
         tech: ["React", "TypeScript", "Vite"],
       },
-      // add more projects here
-
-      /*{
-        name: "Enterprise Dashboard",
+      {
+        name: "Arshi Nagar",
         description: "Comprehensive analytics platform for enterprise data management and real-time visualization.",
         link: "#",
         tech: ["Next.js", "Tailwind", "D3.js"],
       },
+      {
+        name: "Waqt",
+        description: "Comprehensive analytics platform for enterprise data management and real-time visualization.",
+        link: "#",
+        tech: ["Next.js", "Tailwind", "D3.js"],
+      },
+      {
+        name: "VIRO-Proto",
+        description: "A personal AI Observation & Experimentation tool. A research-oriented web prototype focused on intelligent system behavior, interaction models, and experimental digital interfaces.",
+        link: "#",
+        tech: ["Next.js", "Tailwind", "D3.js"],
+      },
+
+      // add more projects here
+
+      /*
       {
         name: "SaaS Marketing Site",
         description: "High-conversion landing page with optimized performance and SEO for a leading SaaS provider.",
@@ -122,18 +136,18 @@ const portfolioSegments = [
 
 const teamMembers = [
   {
-    name: "V. A..",
-    role: "CEO & Founder",
+    name: "V. Aryan",
+    role: "CEO & Research Director",
     description: "Strategic Vision & Leadership.",
   },
   {
-    name: "Technical Lead",
-    role: "Technical Excellence & Quality Delivery",
+    name: "A. Aritro",
+    role: "Software & Technical Lead",
     description: "Leading technical excellence and ensuring quality delivery.",
   },
   {
-    name: "Research Director",
-    role: "Research & Innovation",
+    name: "Walid Alom",
+    role: "Data Research & Backend Engineer",
     description: "Spearheading research initiatives and knowledge creation.",
   },
 ];
@@ -150,10 +164,10 @@ const Portfolio = () => {
         <div className="mb-24">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-4 block">
-              Our Work
+              Expertise Segments
             </span>
             <h2 className="text-3xl md:text-5xl font-bold font-display mb-6">
-              Expertise <span className="gradient-text">Segments</span>
+              Our <span className="gradient-text">Works</span>
             </h2>
             <p className="text-muted-foreground text-lg">
               Explore our diverse range of digital solutions across multiple industry segments.
